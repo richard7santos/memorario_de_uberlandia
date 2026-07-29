@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memorário de Uberlândia — Histórias de ontem, contadas hoje</title>
+  <meta name="description" content="Um arquivo vivo de memórias de quem viveu — e vive — Uberlândia. Depoimentos escritos, vídeos e lembranças que atravessam gerações.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <img class="nav__logo" src="fotos/logo.png" alt="Memorário de Uberlândia">
+    <nav class="nav__links">
+      <a href="#sobre">Sobre</a>
+      <a href="#numeros">Números</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#historias">Histórias</a>
+      <a class="nav__cta" href="conte-sua-historia.html">Contar história</a>
+    </nav>
+  </header>
+
+  <!-- HERO SLIDER -->
+  <section class="hero">
+    <div class="hero__slides" id="hero-slides">
+      <div class="hero__slide is-active" role="img" aria-label="Estádio Municipal do Parque do Sabiá, época histórica" style="background-image: url('fotos/futel-estadio-parque-do-sabia-39-anos-2.webp');"></div>
+      <div class="hero__slide" role="img" aria-label="Mercado Municipal de Uberlândia" style="background-image: url('fotos/mercado.jpg');"></div>
+      <div class="hero__slide" role="img" aria-label="Praça Tubal Vilela, Uberlândia" style="background-image: url('fotos/tubalvilela.jpg');"></div>
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__kicker" data-anim>Memória viva de Uberlândia</div>
+      <h1 class="hero__title" data-anim style="--delay: 120ms;">Histórias de ontem,<br>contadas hoje.</h1>
+      <p class="hero__subtitle" data-anim style="--delay: 240ms;">Um arquivo vivo de memórias de quem viveu — e vive — Uberlândia. Depoimentos escritos, vídeos e lembranças que atravessam gerações, reunidos em um só lugar.</p>
+      <div class="hero__dots" id="hero-dots" data-anim style="--delay: 360ms;">
+        <button class="hero__dot is-active" aria-label="Slide 1"></button>
+        <button class="hero__dot" aria-label="Slide 2"></button>
+        <button class="hero__dot" aria-label="Slide 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="about__grid">
+      <div>
+        <div class="section-label" data-anim>Sobre o projeto</div>
+        <h2 class="section-title" data-anim style="--delay: 80ms;">Uma cidade contada por quem a viveu</h2>
+        <p class="about__text" data-anim style="--delay: 160ms;">O Memorário de Uberlândia nasce da ideia de que a história de uma cidade não vive só em datas e monumentos, mas nas lembranças de quem passou pelas suas ruas, praças e bairros. Aqui, moradores antigos e novos dividem o mesmo espaço para registrar um fato, uma lembrança de infância, um marco pessoal que também é parte da memória coletiva de Uberlândia.</p>
+        <p class="about__text about__text--last" data-anim style="--delay: 220ms;">Este acervo cresce com cada depoimento — em texto ou em vídeo — construindo, aos poucos, um retrato afetivo da cidade: o antigo e o contemporâneo lado a lado, como duas faces de uma mesma memória.</p>
+        <a class="btn" href="conte-sua-historia.html" data-anim style="--delay: 260ms;">Contar minha história →</a>
+      </div>
+      <div class="about__images" data-anim style="--delay: 100ms;">
+        <div class="about__frame about__frame--old">
+          <img class="photo-cover" src="fotos/gran-otelo.jpg" alt="Estação Rodoviária de Uberlândia, foto antiga">
+        </div>
+        <div class="about__frame about__frame--new">
+          <img class="photo-cover" src="fotos/mulher.jpg" alt="Terminal Rodoviário de Uberlândia atualmente">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIAS -->
+  <section id="historias" class="stories">
+    <div class="stories__inner">
+      <div class="stories__head">
+        <div>
+          <div class="section-label" data-anim>Vozes de Uberlândia</div>
+          <h2 class="section-title" data-anim style="--delay: 80ms;">Histórias que já foram contadas</h2>
+        </div>
+        <a class="btn" href="conte-sua-historia.html" data-anim style="--delay: 140ms;">Contar minha história →</a>
+      </div>
+
+      <div class="stories__grid">
+        <article class="story-card" data-anim>
+          <div class="story-card__media">
+            <div class="image-slot">Miniatura do vídeo</div>
+            <div class="story-card__tag">Vídeo</div>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__quote">“Cresci vendo meu avô contar sobre a construção da praça. Hoje entendi por que ele nunca deixava de passar por lá.”</p>
+            <div class="story-card__person">Marta A.</div>
+            <div class="story-card__meta">Bairro Fundinho · relato em vídeo</div>
+          </div>
+        </article>
+
+        <article class="story-card" data-anim style="--delay: 90ms;">
+          <div class="story-card__media">
+            <div class="image-slot">Foto do autor</div>
+            <div class="story-card__tag">Texto</div>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__quote">“Meu primeiro emprego foi no Mercado Municipal, aos 14 anos. Uberlândia me ensinou a trabalhar e a sonhar.”</p>
+            <div class="story-card__person">José R.</div>
+            <div class="story-card__meta">Bairro Custódio Pereira · depoimento escrito</div>
+          </div>
+        </article>
+
+        <article class="story-card" data-anim style="--delay: 180ms;">
+          <div class="story-card__media">
+            <div class="image-slot">Foto do autor</div>
+            <div class="story-card__tag">Texto</div>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__quote">“Nasci no mesmo ano que o Parque do Sabiá foi inaugurado. Crescemos juntos, de certa forma.”</p>
+            <div class="story-card__person">Cláudia M.</div>
+            <div class="story-card__meta">Bairro Santa Mônica · depoimento escrito</div>
+          </div>
+        </article>
+
+        <article class="story-card" data-anim style="--delay: 270ms;">
+          <div class="story-card__media">
+            <div class="image-slot">Miniatura do vídeo</div>
+            <div class="story-card__tag">Vídeo</div>
+          </div>
+          <div class="story-card__body">
+            <p class="story-card__quote">“A Catedral é onde casei, batizei meus filhos e hoje levo meus netos. É onde a minha história mora.”</p>
+            <div class="story-card__person">Antônio P.</div>
+            <div class="story-card__meta">Centro · relato em vídeo</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMEROS -->
+  <section id="numeros" class="stats">
+    <div class="stats__inner">
+      <div class="section-label" data-anim>Uberlândia em números</div>
+      <h2 class="section-title" data-anim style="--delay: 80ms;">Uma cidade que não para de crescer</h2>
+
+      <div class="stats__grid">
+        <div class="stat-card" data-anim>
+          <div class="stat-card__value">706 mil</div>
+          <div class="stat-card__label">habitantes (estimativa)</div>
+        </div>
+        <div class="stat-card" data-anim style="--delay: 100ms;">
+          <div class="stat-card__value">32 anos</div>
+          <div class="stat-card__label">idade média da população</div>
+        </div>
+        <div class="stat-card" data-anim style="--delay: 200ms;">
+          <div class="stat-card__value">+190%</div>
+          <div class="stat-card__label">crescimento populacional desde 1980</div>
+        </div>
+      </div>
+
+      <div data-anim style="--delay: 100ms;">
+        <div class="growth__caption">Crescimento populacional histórico (dados aproximados)</div>
+        <div class="growth__bars">
+          <div class="growth__item">
+            <div class="growth__value">240 mil</div>
+            <div class="growth__bar" style="height: 38%;"></div>
+            <div class="growth__year">1980</div>
+          </div>
+          <div class="growth__item">
+            <div class="growth__value">367 mil</div>
+            <div class="growth__bar" style="height: 58%;"></div>
+            <div class="growth__year">1991</div>
+          </div>
+          <div class="growth__item">
+            <div class="growth__value">501 mil</div>
+            <div class="growth__bar" style="height: 78%;"></div>
+            <div class="growth__year">2000</div>
+          </div>
+          <div class="growth__item">
+            <div class="growth__value">604 mil</div>
+            <div class="growth__bar" style="height: 92%;"></div>
+            <div class="growth__year">2010</div>
+          </div>
+          <div class="growth__item">
+            <div class="growth__value">706 mil</div>
+            <div class="growth__bar" style="height: 100%;"></div>
+            <div class="growth__year">2024</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section id="mapa" class="section">
+    <div class="map__head">
+      <div class="section-label" data-anim>Pontos de memória</div>
+      <h2 class="section-title" data-anim style="--delay: 80ms;">Mapa turístico e histórico</h2>
+    </div>
+    <div class="map__grid">
+      <article class="map-card" data-anim>
+        <div class="map-card__media">
+          <img class="photo-cover" src="fotos/tubalvilela.jpg" alt="Praça Tubal Vilela">
+        </div>
+        <div class="map-card__body">
+          <div class="map-card__name">Praça Tubal Vilela</div>
+          <p class="map-card__desc">O coração histórico da cidade, ponto de encontro de gerações desde o início do século XX.</p>
+          <a class="link-red" href="#">Ver no mapa →</a>
+        </div>
+      </article>
+
+      <article class="map-card" data-anim style="--delay: 90ms;">
+        <div class="map-card__media">
+          <img class="photo-cover" src="fotos/museu.jpg" alt="Museu Municipal">
+        </div>
+        <div class="map-card__body">
+          <div class="map-card__name">Museu Municipal</div>
+          <p class="map-card__desc">Guarda acervos e registros que contam a formação de Uberlândia ao longo de mais de um século.</p>
+          <a class="link-red" href="#">Ver no mapa →</a>
+        </div>
+      </article>
+
+      <article class="map-card" data-anim style="--delay: 180ms;">
+        <div class="map-card__media">
+          <img class="photo-cover" src="fotos/mercado.jpg" alt="Mercado Municipal">
+        </div>
+        <div class="map-card__body">
+          <div class="map-card__name">Mercado Municipal</div>
+          <p class="map-card__desc">Ponto de comércio e convivência que atravessa décadas na memória afetiva da cidade.</p>
+          <a class="link-red" href="#">Ver no mapa →</a>
+        </div>
+      </article>
+
+      <article class="map-card" data-anim style="--delay: 270ms;">
+        <div class="map-card__media">
+          <img class="photo-cover" src="fotos/futel-estadio-parque-do-sabia-39-anos-2.webp" alt="Parque do Sabiá">
+        </div>
+        <div class="map-card__body">
+          <div class="map-card__name">Parque do Sabiá</div>
+          <p class="map-card__desc">Um dos maiores parques urbanos da região, palco de lazer para famílias uberlandenses.</p>
+          <a class="link-red" href="#">Ver no mapa →</a>
+        </div>
+      </article>
+
+      <article class="map-card" data-anim style="--delay: 360ms;">
+        <div class="map-card__media">
+          <img class="photo-cover" src="fotos/catedral.jpg" alt="Catedral Metropolitana">
+        </div>
+        <div class="map-card__body">
+          <div class="map-card__name">Catedral Metropolitana</div>
+          <p class="map-card__desc">Marco arquitetônico e religioso, referência visual do centro da cidade.</p>
+          <a class="link-red" href="#">Ver no mapa →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">MEMORÁRIO <span>DE UBERLÂNDIA</span></div>
+        <p class="footer__text">Um arquivo coletivo de memórias, depoimentos e vídeos sobre a vida em Uberlândia — de ontem e de hoje.</p>
+      </div>
+      <div>
+        <div class="footer__heading">Navegue</div>
+        <nav class="footer__nav">
+          <a href="#sobre">Sobre o projeto</a>
+          <a href="#numeros">Números da cidade</a>
+          <a href="#mapa">Mapa turístico</a>
+          <a href="#historias">Histórias</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer__heading">Participe</div>
+        <p class="footer__text">Tem uma lembrança de Uberlândia para compartilhar?</p>
+        <a class="footer__link" href="conte-sua-historia.html">Contar minha história →</a>
+      </div>
+    </div>
+    <div class="footer__copy">© 2026 Memorário de Uberlândia. Um projeto colaborativo de memória urbana.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
